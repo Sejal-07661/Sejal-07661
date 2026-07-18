@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi, I'm Sejal 👋
 
-<!--
-**Sejal-07661/Sejal-07661** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA student | 💻 Software Engineering Intern @ ShopCardd
 
-Here are some ideas to get you started:
+I'm currently working across two tracks — building microservices for an e-commerce backend, and developing **AIGW-CORE**, an AI gateway system with auth, rate limiting, and WhatsApp webhook integration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**🛠️ Tech I work with:**
+
+`JavaScript` `TypeScript` `Node.js` `Express` `Python` `FastAPI` `MongoDB` `Redis` `RabbitMQ`
+
+**🚀 What I'm building:**
+- **AIGW-CORE** — FastAPI-based AI gateway with JWT auth, Redis-backed idempotency, audit logging, and rate limiting
+- **WanderStay** — Full-stack Airbnb-style listing platform (Node.js, Express, MongoDB)
+
+**📚 Background:**
+Academic foundation in IoT & embedded systems, now focused on full-stack and backend engineering.
+
+**📫 Reach me:** feel free to check out my repositories below!
